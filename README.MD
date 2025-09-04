@@ -17,25 +17,6 @@ Generate downloadable QR Codes for any content — URLs, text, emails, WiFi, vCa
 - Instant download button
 - Clean and intuitive interface
 
-## Setup
-
-Clone the repo and run:
-
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-## 🌐 Live Demo
-
-[👉 Try the App](https://your-app-url.streamlit.app)
-
-## 🖼️ Preview
-
-![QR Demo](https://your-preview-image.png)
-
----
-
 ## What This Project Demonstrates
 
 - Python scripting and modular logic
